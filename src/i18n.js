@@ -28,7 +28,7 @@ const resources = {
       },
       boot: {
         cpu: "Detecting CPU: Software Engineer (16 Red Bull cores)",
-        graduacao: "Started Undergraduate in Computer Science",
+        graduacao: "Started Undergraduate in Software Engineering",
         teaching: "Started PUC Minas teaching daemon (software-engineering.service)",
         cafe: "coffee.service: coffee level below 20%, refilling...",
         projetos: "Reached target Projects and Experiences",
@@ -814,7 +814,7 @@ const resources = {
       },
       boot: {
         cpu: "Detectando CPU: Engenheiro de Software (16 núcleos de Red Bull)",
-        graduacao: "Started Graduação em Ciência da Computação",
+        graduacao: "Started Graduação em Engenharia de Software",
         teaching: "Started PUC Minas teaching daemon (engenharia-de-software.service)",
         cafe: "cafe.service: nível de café abaixo de 20%, reabastecendo...",
         projetos: "Reached target Projetos e Experiências",
